@@ -34,10 +34,10 @@ drug_code,dpd_url,pm_update_date,fetch_status,checked_on,pm_update_date_old,has_
 79275,https://health-products.canada.ca/dpd-bdpp/info?lang=en&code=79275,2025-12-02,OK,2026-12-16,2025-12-02,0
 80247,https://health-products.canada.ca/dpd-bdpp/info?lang=en&code=80247,2025-09-23,OK,2026-12-16,2025-09-23,0
 84031,https://health-products.canada.ca/dpd-bdpp/info?lang=en&code=84031,2024-06-27,OK,2026-12-16,2024-06-27,0
-84080,https://health-products.canada.ca/dpd-bdpp/info?lang=en&code=84080,,NOT_FOUND,2026-12-16,2023-10-03,0
+84080,https://health-products.canada.ca/dpd-bdpp/info?lang=en&code=84080,2023-10-03,OK,2026-12-16,2023-10-03,0
 84081,https://health-products.canada.ca/dpd-bdpp/info?lang=en&code=84081,2023-10-03,OK,2026-12-16,2023-10-03,0
 84082,https://health-products.canada.ca/dpd-bdpp/info?lang=en&code=84082,2023-10-03,OK,2026-12-16,2023-10-03,0
-84649,https://health-products.canada.ca/dpd-bdpp/info?lang=en&code=84649,2025-07-08,OK,2026-12-16,2025-07-08,0
+84649,https://health-products.canada.ca/dpd-bdpp/info?lang=en&code=84649,2026-12-10,OK,2026-12-16,2025-07-08,1
 85352,https://health-products.canada.ca/dpd-bdpp/info?lang=en&code=85352,2026-02-03,OK,2026-12-16,2026-02-03,0
 85458,https://health-products.canada.ca/dpd-bdpp/info?lang=en&code=85458,2026-07-03,OK,2026-12-16,2026-07-03,0
 85857,https://health-products.canada.ca/dpd-bdpp/info?lang=en&code=85857,2023-07-06,OK,2026-12-16,2023-07-06,0
